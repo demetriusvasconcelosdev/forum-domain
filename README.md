@@ -17,6 +17,12 @@ The question module encapsulates state transitions. The forum service takes a ma
 Run `npm test`.
 
 <!-- fluxo -->
+## Regras de negócio
+
+A [entidade Question](src/domain/question.js) exige autor, título e conteúdo. A resposta exige autor e texto. Espaços isolados não são aceitos como texto. Tanto a pergunta quanto a resposta recebem um identificador próprio.
+
+A seleção da resposta aceita exige a identidade do autor da pergunta e o ID de uma resposta daquela pergunta. Uma tentativa inválida lança `Not allowed` antes de mudar a seleção. Uma nova seleção válida substitui o ID anterior.
+
 ## Exemplo de execução
 
 A pergunta recebe uma resposta com identificador próprio. O teste verifica que o autor da resposta não pode aceitá-la em nome de quem perguntou. O autor da pergunta escolhe a resposta aceita. A regra é exercitada diretamente no domínio JavaScript.
