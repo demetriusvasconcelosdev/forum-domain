@@ -15,3 +15,11 @@ The question module encapsulates state transitions. The forum service takes a ma
 ## Verification
 
 Run `npm test`.
+
+<!-- fluxo -->
+## Exemplo de execução
+
+A pergunta recebe uma resposta com identificador próprio. O teste verifica que o autor da resposta não pode aceitá-la em nome de quem perguntou. O autor da pergunta escolhe a resposta aceita. A regra é exercitada diretamente no domínio JavaScript.
+
+![Teste da autorização para aceitar uma resposta](docs/fluxo/1.png)
+<!-- /fluxo -->
